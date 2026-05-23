@@ -35,12 +35,11 @@ BepInEx/plugins/GR_Suchti_CheatPanel/GR_Suchti_CheatPanel.dll
 
 Press `F9` in-game to open or close the Cheat Panel.
 
-The hotkey can be changed in the config file or through the Suchti Mod Manager.
+`F9` is the default hotkey. It can be changed in the config file or through the Suchti Mod Manager.
 
 ## Notes
 
 - Tested with Global Rescue `0.3.29`.
-- Current version: `0.0.3`.
 - Config is stored next to the DLL.
 - The mod can be configured in-game with `GR_Suchti_ModManager`.
 - Mod Manager metadata is provided through the GitHub meta files.
